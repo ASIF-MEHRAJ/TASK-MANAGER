@@ -23,6 +23,6 @@ A sleek, lightweight, and high-performance productivity application built from t
 
 Since this project uses pure, native web technologies, there is no need for `npm install` or complex build tools. 
 
-1. **Clone the repository:**
+1. **Live Link:**
    ```bash
-   git clone [https://github.com/your-username/interactive-task-manager.git](https://github.com/your-username/interactive-task-manager.git)
+    https://asif-mehraj.github.io/TASK-MANAGER/
